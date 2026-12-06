@@ -191,6 +191,7 @@ ID,Titel,Preis,Region,Typ,Datum_entdeckt,Status
 3515255,Građevinsko zemljište 803 m² za vikendicu ili manju kuću – Jagnjić Dol32.120 €40 €/m2,32.120 €,Istrien,Wohnung,2026-09-18,Entfernt/Verkauft
 7497590,"Građevinsko zemljište 980 m2, G. Vukojevac, Lekenik29.500 €30 €/m2",29.500 €,Istrien,Wohnung,2026-09-26,Entfernt/Verkauft
 7287462,Građevinsko zemljište Gornji Vukojevac 630 - 1000 m218.900 €30 €/m2,18.900 €,Istrien,Wohnung,2026-09-26,Entfernt/Verkauft
+7719401,Građevinsko zemljište Kamen 752+237m2200.000 €202 €/m2,200.000 €,Istrien,Wohnung,2026-12-06,Aktiv
 7664337,Građevinsko zemljište Sveti Ivan Zelina (Blaškovec) 4000m240.000 €10 €/m2,40.000 €,Istrien,Wohnung,2026-12-05,Aktiv
 7539720,"Građevinsko zemljište Veliki Grđevac i objekti za preradu ljekovitog bilja, Veliki Grđevac , 8000m2190.000 €24 €/m2",190.000 €,Istrien,Wohnung,2026-09-16,Entfernt/Verkauft
 7373011,Građevinsko zemljište na rubu naselja59.700 €84 €/m2,59.700 €,Istrien,Wohnung,2026-12-04,Entfernt/Verkauft
@@ -364,6 +365,7 @@ ID,Titel,Preis,Region,Typ,Datum_entdeckt,Status
 7541630,"Kuća Ivanić-Grad - Okolica (Caginec), 260m2, 5-sobna129.000 €114.900 €442 €/m2",129.000 €,Istrien,Wohnung,2026-09-28,Entfernt/Verkauft
 7041331,"Kuća Ivanić-Grad - Okolica (Lijevi Dubrovčak), 65m2, 4-sobna38.000 €585 €/m2",38.000 €,Istrien,Wohnung,2026-10-12,Entfernt/Verkauft
 7656160,"Kuća Jakšić (Eminovci), 56m2, 3-sobna58.000 €1.036 €/m2",58.000 €,Istrien,Wohnung,2026-10-27,Entfernt/Verkauft
+7719828,Kuća Jalžabet (Kaštelanec) 4-sobna68.000 €425 €/m2,68.000 €,Istrien,Wohnung,2026-12-06,Aktiv
 7531793,Kuća Jarun prodaja359.000 €2.564 €/m2,359.000 €,Istrien,Wohnung,2026-09-29,Entfernt/Verkauft
 7683897,"Kuća Kapela (Botinac), 101.29m2, 2-sobna60.000 €592 €/m2",60.000 €,Istrien,Wohnung,2026-11-16,Entfernt/Verkauft
 7677112,"Kuća Klanjec (Dol Klanječki), - 130m2, 3-sobna57.000 €438 €/m2",57.000 €,Istrien,Wohnung,2026-11-27,Entfernt/Verkauft
@@ -551,6 +553,7 @@ ID,Titel,Preis,Region,Typ,Datum_entdeckt,Status
 7478781,"Novogradnja Pula centar - 34 m2, 1S+DB, prizemlje A01203.520 €6.000 €/m2",203.520 €,Istrien,Wohnung,2026-10-14,Entfernt/Verkauft
 7640802,"Novogradnja Vidikovac - 1S+DB, 37 m2, 2. kat (S25)150.000 €4.068 €/m2",150.000 €,Istrien,Wohnung,2026-11-12,Entfernt/Verkauft
 6913825,"Novogradnja stanovi u Korčuli po mjeri tržišta,fer cijena,PDV uključen u cijenu,preostalo 6 stanova385.000 €295.000 €4.041 €/m2",385.000 €,Istrien,Wohnung,2026-10-03,Entfernt/Verkauft
+7696927,"Novogradnja – 2-sobni stan (36 m² + terasa 8,5 m²) s garažnim mjestom i spremištem, Dubrava850 €800 €/mjesec",850 €,Istrien,Wohnung,2026-12-06,Aktiv
 7493016,Novogradnja-Kuća u prirodi  s pogledom i saunom395.000 €359.000 €2.316 €/m2,395.000 €,Istrien,Wohnung,2026-11-09,Entfernt/Verkauft
 7478329,Novogradnja-Prodaja-Stan 84m2 u luksuznoj zgradi s bazenom i garažom412.447 €4.893 €/m2,412.447 €,Istrien,Wohnung,2026-10-15,Entfernt/Verkauft
 7524982,Novogradnja-Stan 66m2-Medvešćak-Nova Ves525.000 €7.955 €/m2,525.000 €,Istrien,Wohnung,2026-10-15,Entfernt/Verkauft
@@ -558,6 +561,7 @@ ID,Titel,Preis,Region,Typ,Datum_entdeckt,Status
 7583296,Novouređen jednosoban stan u Luščiću500 €/mjesec,500 €/mjesec,Istrien,Wohnung,2026-10-02,Entfernt/Verkauft
 7704455,Novouređen stan za najam750 €/mjesec,750 €/mjesec,Istrien,Wohnung,2026-11-30,Entfernt/Verkauft
 7350053,"Novouređen trosoban stan NKP 69,3 m2 u Centru Zagreba - Šenoina ulica.350.000 €308.000 €4.444 €/m2",350.000 €,Istrien,Wohnung,2026-10-19,Entfernt/Verkauft
+7680243,Novouređena dalmatinska kamena kuća270.000 €235.000 €2.374 €/m2,270.000 €,Istrien,Wohnung,2026-12-06,Aktiv
 7638796,Novouređena kuća u Zagorju spremna za turistički najam površine 92 m2130.000 €1.413 €/m2,130.000 €,Istrien,Wohnung,2026-10-19,Entfernt/Verkauft
 7423276,Novouređeni dvosobni stan (69m2) - Veslačka ulica900 €800 €/mjesec,900 €,Istrien,Wohnung,2026-09-28,Entfernt/Verkauft
 7640089,"Novouređeni stan u Crnom, Zadar - prvi, dugoročni najam800 €/mjesec",800 €/mjesec,Istrien,Wohnung,2026-10-31,Entfernt/Verkauft
@@ -679,7 +683,7 @@ ID,Titel,Preis,Region,Typ,Datum_entdeckt,Status
 7703457,"Prečko, dvosoban stan 60m2, 3.kat (lift), klima, pored tram. stanice i tržnice700 €/mjesec",700 €/mjesec,Istrien,Wohnung,2026-11-29,Entfernt/Verkauft
 7373592,"Prilika! Apartman s bazenom i pristupom plaži – okolica Novog Vinodolskog, 200 m od mora!319.000 €299.000 €4.271 €/m2",319.000 €,Istrien,Wohnung,2026-11-27,Entfernt/Verkauft
 7551802,Prilika! Stan s pogledom na more239.000 €4.686 €/m2,239.000 €,Istrien,Wohnung,2026-12-04,Entfernt/Verkauft
-7707953,Primošten | Jednosoban stan B8 s bazenom i pogledom na more277.500 €5.045 €/m2,277.500 €,Istrien,Wohnung,2026-12-05,Aktiv
+7707953,Primošten | Jednosoban stan B8 s bazenom i pogledom na more277.500 €5.045 €/m2,277.500 €,Istrien,Wohnung,2026-12-05,Entfernt/Verkauft
 7691072,Privatno-Kamena Kuća u staroj jezgri Cavtata s pomoćnim zgradama i velikim ograđenim vrtom za obnovu620.000 €5.299 €/m2,620.000 €,Istrien,Wohnung,2026-11-20,Entfernt/Verkauft
 7657626,"Prizemlje i suteren kuce u centru Omišlja, otok Krk155.000 €1.148 €/m2",155.000 €,Istrien,Wohnung,2026-10-28,Entfernt/Verkauft
 7629636,Prodaja - Kuća 200m2 s bazenom- Svetvinčenat790.000 €3.950 €/m2,790.000 €,Istrien,Wohnung,2026-10-15,Entfernt/Verkauft
@@ -863,7 +867,7 @@ ID,Titel,Preis,Region,Typ,Datum_entdeckt,Status
 7662348,"Stan Kaštela (Kaštel Gomilica), 45m2, 1-sobni550 €/mjesec",550 €/mjesec,Istrien,Wohnung,2026-11-01,Entfernt/Verkauft
 7681737,"Stan Kaštela (Kaštel Sućurac), 72m2, 3-sobni800 €/mjesec",800 €/mjesec,Istrien,Wohnung,2026-11-15,Entfernt/Verkauft
 7608294,"Stan Kaštela (Kaštel Sućurac), novogradnja1 €/mjesec",1 €/mjesec,Istrien,Wohnung,2026-10-06,Entfernt/Verkauft
-7719190,"Stan Kaštela (Kaštel Štafilić), 56m2, 2-sobni600 €/mjesec",600 €/mjesec,Istrien,Wohnung,2026-12-05,Aktiv
+7719190,"Stan Kaštela (Kaštel Štafilić), 56m2, 2-sobni600 €/mjesec",600 €/mjesec,Istrien,Wohnung,2026-12-05,Entfernt/Verkauft
 7553436,"Stan Korčula (Žrnovo), 108m2, 3-sobni10 €",10 €,Istrien,Wohnung,2026-09-22,Entfernt/Verkauft
 7680306,"Stan Ludbreg (Ludbreg), 70m2, 3-sobni139.000 €1.986 €/m2",139.000 €,Istrien,Wohnung,2026-11-13,Entfernt/Verkauft
 7016716,"Stan Makarska (Makarska), 110m2, 3-sobni1.100 €/mjesec",1.100 €/mjesec,Istrien,Wohnung,2026-10-21,Entfernt/Verkauft
@@ -883,6 +887,7 @@ ID,Titel,Preis,Region,Typ,Datum_entdeckt,Status
 7555508,"Stan Novi Zagreb - Istok (Dugave), 63m2, 4-sobni750 €/mjesec",750 €/mjesec,Istrien,Wohnung,2026-09-23,Entfernt/Verkauft
 7685569,"Stan Novi Zagreb - Istok (Sopot), 75m2, 3-sobni850 €/mjesec",850 €/mjesec,Istrien,Wohnung,2026-11-17,Entfernt/Verkauft
 7529390,"Stan Novi Zagreb - Istok (Travno), 63.25m2, 3-sobni285.000 €4.506 €/m2",285.000 €,Istrien,Wohnung,2026-09-12,Entfernt/Verkauft
+7670836,"Stan Novi Zagreb - Istok (Travno), 65.8m2, 3-sobni310.000 €4.711 €/m2",310.000 €,Istrien,Wohnung,2026-12-06,Aktiv
 7501314,"Stan Novi Zagreb - Istok (Travno), 80m2, 3-sobni800 €/mjesec",800 €/mjesec,Istrien,Wohnung,2026-09-19,Entfernt/Verkauft
 7654621,"Stan Novi Zagreb - Istok (Utrina), 21m2, Garsonijera455 €/mjesec",455 €/mjesec,Istrien,Wohnung,2026-10-26,Entfernt/Verkauft
 7568976,"Stan Novi Zagreb - Istok (Zapruđe), 66.19m2, 3-sobni + garažno PM + ostava339.000 €5.122 €/m2",339.000 €,Istrien,Wohnung,2026-09-25,Entfernt/Verkauft
@@ -893,6 +898,7 @@ ID,Titel,Preis,Region,Typ,Datum_entdeckt,Status
 7634991,"Stan Novi Zagreb - Zapad (Siget), 46m2, 2-sobni750 €/mjesec",750 €/mjesec,Istrien,Wohnung,2026-10-16,Entfernt/Verkauft
 7629296,"Stan Novi Zagreb - Zapad (Siget), 52m2, 2-sobni, bez provizije700 €/mjesec",700 €/mjesec,Istrien,Wohnung,2026-10-11,Entfernt/Verkauft
 7426437,"Stan Novi Zagreb - Zapad (Sveta Klara), 37m2550 €/mjesec",550 €/mjesec,Istrien,Wohnung,2026-11-15,Entfernt/Verkauft
+7719417,"Stan Novi Zagreb - Zapad (Trnsko), 49m2, 2-sobni220.000 €4.490 €/m2",220.000 €,Istrien,Wohnung,2026-12-06,Aktiv
 7539894,Stan Novi Zagreb Siget garsonjera 25 m2 Aleja Pomoraca 170.000 €6.800 €/m2,170.000 €,Istrien,Wohnung,2026-09-17,Entfernt/Verkauft
 7576309,Stan Omiš Nemira 65m2  3-sobni500 €/mjesec,500 €/mjesec,Istrien,Wohnung,2026-11-08,Entfernt/Verkauft
 7698311,"Stan Osijek (Bosutsko naselje), 40m2, 2-sobni450 €/mjesec",450 €/mjesec,Istrien,Wohnung,2026-11-30,Entfernt/Verkauft
@@ -904,7 +910,7 @@ ID,Titel,Preis,Region,Typ,Datum_entdeckt,Status
 7688558,"Stan Osijek (Gornji grad / Centar), 55.6m2, 2-sobni190.000 €3.417 €/m2",190.000 €,Istrien,Wohnung,2026-11-18,Entfernt/Verkauft
 7491913,"Stan Osijek (Gornji grad / Centar), 73 m2, 4-sobni600 €/mjesec",600 €/mjesec,Istrien,Wohnung,2026-09-24,Entfernt/Verkauft
 7519617,"Stan Osijek (Jug II), 26.76m2, 1-sobni94.000 €3.513 €/m2",94.000 €,Istrien,Wohnung,2026-10-15,Entfernt/Verkauft
-7718381,"Stan Osijek (Jug II), 45.12 m2, dvosobni145.000 €3.214 €/m2",145.000 €,Istrien,Wohnung,2026-12-05,Aktiv
+7718381,"Stan Osijek (Jug II), 45.12 m2, dvosobni145.000 €3.214 €/m2",145.000 €,Istrien,Wohnung,2026-12-05,Entfernt/Verkauft
 7542697,"Stan Osijek (Jug II), 45.46m2, 2-sobni600 €500 €/mjesec",600 €,Istrien,Wohnung,2026-11-01,Entfernt/Verkauft
 7537417,"Stan Osijek (Retfala), 37.13m2, 1-sobni
 PRODAJE VLASNIK145.000 €3.905 €/m2",145.000 €,Istrien,Wohnung,2026-09-14,Entfernt/Verkauft
@@ -954,6 +960,7 @@ PRODAJE VLASNIK145.000 €3.905 €/m2",145.000 €,Istrien,Wohnung,2026-09-14,E
 7540098,Stan Sesvete Kobiljak550 €/mjesec,550 €/mjesec,Istrien,Wohnung,2026-09-16,Entfernt/Verkauft
 7630429,"Stan Sisak (Centar), 62m2, 3-sobni187.000 €177.650 €2.865 €/m2",187.000 €,Istrien,Wohnung,2026-11-05,Entfernt/Verkauft
 7534887,"Stan Slavonski Brod (Naselje Kralja Tomislava), 60m2, 2-sobni94.000 €1.567 €/m2",94.000 €,Istrien,Wohnung,2026-09-13,Entfernt/Verkauft
+7719843,"Stan Split (Dobri), 60m2, 2-sobni350.000 €5.833 €/m2",350.000 €,Istrien,Wohnung,2026-12-06,Aktiv
 7016681,"Stan Split (Duilovo), 57m2, 1-sobni900 €/mjesec",900 €/mjesec,Istrien,Wohnung,2026-11-16,Entfernt/Verkauft
 7680242,"Stan Split (Firule), 48m2, 2-sobni, 1. kat, balkon, parking mjesto, djelomičan pogled na more430.000 €8.958 €/m2",430.000 €,Istrien,Wohnung,2026-11-13,Entfernt/Verkauft
 7576371,"Stan Split (Kila), 69.34m2, 2-sobni s vl.garažnim mjestom360.000 €5.143 €/m2",360.000 €,Istrien,Wohnung,2026-10-04,Entfernt/Verkauft
@@ -1021,7 +1028,7 @@ PRODAJE VLASNIK145.000 €3.905 €/m2",145.000 €,Istrien,Wohnung,2026-09-14,E
 7592329,"Stan centar Zagreba (Britanac), 35m2, 1-sobni700 €/mjesec",700 €/mjesec,Istrien,Wohnung,2026-10-04,Entfernt/Verkauft
 7502734,"Stan i garažno parkirno mjesto Split (Pazdigrad), 65m2, 2-sobni1.100 €/mjesec",1.100 €/mjesec,Istrien,Wohnung,2026-10-02,Entfernt/Verkauft
 7683208,Stan kod hotela Lero435.000 €5.995 €/m2,435.000 €,Istrien,Wohnung,2026-11-15,Entfernt/Verkauft
-7717748,Stan na atraktivnoj lokaciji s dvije spavaće sobe u Trogiru250.000 €4.717 €/m2,250.000 €,Istrien,Wohnung,2026-12-05,Aktiv
+7717748,Stan na atraktivnoj lokaciji s dvije spavaće sobe u Trogiru250.000 €4.717 €/m2,250.000 €,Istrien,Wohnung,2026-12-05,Entfernt/Verkauft
 7394414,Stan na prvom katu sa pogledom na more159.000 €3.614 €/m2,159.000 €,Istrien,Wohnung,2026-09-18,Entfernt/Verkauft
 7509315,Stan na Črnomercu230.000 €3.833 €/m2,230.000 €,Istrien,Wohnung,2026-10-04,Entfernt/Verkauft
 7607200,Stan od 45 m2 u Sigminim zgradama s garažom700 €/mjesec,700 €/mjesec,Istrien,Wohnung,2026-10-20,Entfernt/Verkauft
@@ -1033,7 +1040,7 @@ PRODAJE VLASNIK145.000 €3.905 €/m2",145.000 €,Istrien,Wohnung,2026-09-14,E
 7515724,"Stan sa dvije stambene jedinice, Rijeka (Turnic), prodaja, prodaje vlasnik235.000 €3.983 €/m2",235.000 €,Istrien,Wohnung,2026-09-17,Entfernt/Verkauft
 7633151,Stan trosoban 55 kvadrata iza INE u gradu600 €/mjesec,600 €/mjesec,Istrien,Wohnung,2026-10-13,Entfernt/Verkauft
 7226087,Stan u Hercegovačkoj u Zagrebu 1.300 €999 €/mjesec,1.300 €,Istrien,Wohnung,2026-11-18,Entfernt/Verkauft
-7715491,Stan u Rijeci 750 €/mjesec,750 €/mjesec,Istrien,Wohnung,2026-12-04,Aktiv
+7715491,Stan u Rijeci 750 €/mjesec,750 €/mjesec,Istrien,Wohnung,2026-12-04,Entfernt/Verkauft
 7061591,Stan u Supetru na otoku Braču500 €450 €/mjesec,500 €,Istrien,Wohnung,2026-11-07,Entfernt/Verkauft
 7617467,"Stan u Zagrebu - Vlaška ulica, 28 m2126.000 €4.500 €/m2",126.000 €,Istrien,Wohnung,2026-10-15,Entfernt/Verkauft
 7551189,Stan u blizini plaže Valkane i šetnice Lungomare 135.000 €4.219 €/m2,135.000 €,Istrien,Wohnung,2026-09-20,Entfernt/Verkauft
@@ -1045,6 +1052,7 @@ PRODAJE VLASNIK145.000 €3.905 €/m2",145.000 €,Istrien,Wohnung,2026-09-14,E
 7526819,Stan u samom centru Zagreba – bez agencijske provizije! 239.999 €2.927 €/m2,239.999 €,Istrien,Wohnung,2026-09-23,Entfernt/Verkauft
 7568791,Stan uz plažu105.000 €3.621 €/m2,105.000 €,Istrien,Wohnung,2026-11-17,Entfernt/Verkauft
 7408750,"Stan za adaptaciju PRILIKA - suteren, TOP lokacija ZELENI VAL kod hotela Sheraton160.000 €139.000 €2.242 €/m2",160.000 €,Istrien,Wohnung,2026-10-03,Entfernt/Verkauft
+7719443,Stan za do 10/11 radnika- UMAG -Dugoročno-uključene režije i čišćenje (iznajmljivanje)2.900 €/mjesec,2.900 €/mjesec,Istrien,Wohnung,2026-12-06,Aktiv
 7453472,Stan za najam 124m2 - Gupčeva zvijezda1.600 €/mjesec,1.600 €/mjesec,Istrien,Wohnung,2026-09-21,Entfernt/Verkauft
 7441785,Stan za najam Trešnjevka780 €740 €/mjesec,780 €,Istrien,Wohnung,2026-10-30,Entfernt/Verkauft
 6986729,"Stan za najam: Zagreb-Centar (Britanac), 30 m2 - pogodno za studente (iznajmljivanje)550 €/mjesec",550 €/mjesec,Istrien,Wohnung,2026-09-28,Entfernt/Verkauft
@@ -1105,7 +1113,7 @@ PRODAJE VLASNIK145.000 €3.905 €/m2",145.000 €,Istrien,Wohnung,2026-09-14,E
 7676708,"Tražena lokacija, sunčanih 3 hektara43.000 €430 €/m2",43.000 €,Istrien,Wohnung,2026-11-26,Entfernt/Verkauft
 7535612,Traži se cimerica350 €,350 €,Istrien,Wohnung,2026-10-25,Entfernt/Verkauft
 7485775,"Trešnjevka - plac, 122.00 m2/ 4 spavaće sobe/ 2 kupaonice, moguća ZAMJENA za manji stan uz nadoplatu465.000 €3.811 €/m2",465.000 €,Istrien,Wohnung,2026-10-16,Entfernt/Verkauft
-7607819,Trešnjevka kod Doma sportova- funkcionalan 2-sobni stan & prostrani balkon !900 €800 €/mjesec,900 €,Istrien,Wohnung,2026-12-05,Aktiv
+7607819,Trešnjevka kod Doma sportova- funkcionalan 2-sobni stan & prostrani balkon !900 €800 €/mjesec,900 €,Istrien,Wohnung,2026-12-05,Entfernt/Verkauft
 7662625,"Trešnjevka/Novogradnja, luksuzni višetažni 4-sobni stan 104m2 sa terasom i parkirnim mjestom..430.000 €4.135 €/m2",430.000 €,Istrien,Wohnung,2026-11-13,Entfernt/Verkauft
 7191172,Trgovina u Bregani130.000 €108.000 €2.292 €/m2,130.000 €,Istrien,Wohnung,2026-11-19,Entfernt/Verkauft
 7100209,"Tri etaže mira, svjetla i ugode – stan koji vas voli natrag399.000 €336.600 €2.200 €/m2",399.000 €,Istrien,Wohnung,2026-09-12,Entfernt/Verkauft
@@ -1123,7 +1131,7 @@ PRODAJE VLASNIK145.000 €3.905 €/m2",145.000 €,Istrien,Wohnung,2026-09-14,E
 7528444,UMAG - STAN S OKUĆNICOM U NOVOGRADNJI NA MIRNOJ LOKACIJI259.000 €3.700 €/m2,259.000 €,Istrien,Wohnung,2026-09-24,Entfernt/Verkauft
 7522481,Ugodan stan za najam - Fallerovo šetalište 700 €/mjesec,700 €/mjesec,Istrien,Wohnung,2026-11-30,Entfernt/Verkauft
 7632356,Ugodna i moderna obiteljska kuća | Botinec (Novi Zagreb)365.000 €2.808 €/m2,365.000 €,Istrien,Wohnung,2026-10-25,Entfernt/Verkauft
-7718269,"Uhodan Boutique Hotel: Medulin,9 soba,650 m2, prodaja(pod račun stanovi u Puli)1.900.000 €2.923 €/m2",1.900.000 €,Istrien,Wohnung,2026-12-04,Aktiv
+7718269,"Uhodan Boutique Hotel: Medulin,9 soba,650 m2, prodaja(pod račun stanovi u Puli)1.900.000 €2.923 €/m2",1.900.000 €,Istrien,Wohnung,2026-12-04,Entfernt/Verkauft
 7639038,"Ulica Jordanovac 43m2  , parking osigurom rampom , vrt, dva balkona 254.500 €5.919 €/m2",254.500 €,Istrien,Wohnung,2026-10-28,Entfernt/Verkauft
 7696817,"Ured najam u centru ZG, Masarykova, uključeni WiFi & režije, uk.30m2299 €",299 €,Istrien,Wohnung,2026-11-25,Entfernt/Verkauft
 7520457,Uredna i povoljna vikendica na planini27.000 €312 €/m2,27.000 €,Istrien,Wohnung,2026-10-20,Entfernt/Verkauft
@@ -1133,8 +1141,10 @@ PRODAJE VLASNIK145.000 €3.905 €/m2",145.000 €,Istrien,Wohnung,2026-09-14,E
 7511333,"VELIKO IMANJE IZMEĐU DVIJE RIJEKE, A BLIZU AUTOPUTA70.000 €680 €/m2",70.000 €,Istrien,Wohnung,2026-10-20,Entfernt/Verkauft
 7417065,VIKENDICA sa vinogradom i vočnjakom 3550 m235.550 €10 €/m2,35.550 €,Istrien,Wohnung,2026-11-03,Entfernt/Verkauft
 7607997,VINTIJAN – GRAĐEVINSKO ZEMLJIŠTE 805 m² – ODLIČNA LOKACIJA UZ CESTU!110.000 €137 €/m2,110.000 €,Istrien,Wohnung,2026-10-17,Entfernt/Verkauft
+7719927,"VODICE - GRAĐEVINSKI TEREN S LOKACIJSKOM INFORMACIJOM; 3 objekta, svaki s 4 stambene jedinice257.270 €130 €/m2",257.270 €,Istrien,Wohnung,2026-12-06,Aktiv
 7555449,VODICE PREMIUM SMART HOME stanovi 85m2 - 138m2304.352 €3.200 €/m2,304.352 €,Istrien,Wohnung,2026-09-23,Entfernt/Verkauft
 7432262,"VOLME, PREDIVNA PRIZEMNICA U BLIZINI MORA, PRILIKA!269.000 €3.816 €/m2",269.000 €,Istrien,Wohnung,2026-10-15,Entfernt/Verkauft
+6910313,Varaždin - 3-sobni stan 65m2700 €/mjesec,700 €/mjesec,Istrien,Wohnung,2026-12-06,Aktiv
 7551966,"Varaždin - Hraščica - Sračinec , zemljište za solarnu elektranu i kao građevinsko595.000 €35 €/m2",595.000 €,Istrien,Wohnung,2026-09-20,Entfernt/Verkauft
 7665627,"Varaždin, Grada Koblenza, dvosoban stan212.000 €3.632 €/m2",212.000 €,Istrien,Wohnung,2026-11-27,Entfernt/Verkauft
 7703218,Varaždin: 40m2 jednosoban stan na top lokaciji 500 €/mjesec,500 €/mjesec,Istrien,Wohnung,2026-11-29,Entfernt/Verkauft
@@ -1223,7 +1233,7 @@ PRODAJE VLASNIK145.000 €3.905 €/m2",145.000 €,Istrien,Wohnung,2026-09-14,E
 7445486,"Zrinska brda ,oaza mira i prirode za obiteljski život bez buke i prometa145.000 €135.000 €971 €/m2",145.000 €,Istrien,Wohnung,2026-09-23,Entfernt/Verkauft
 7704421,"dugoročno-Stan Split (Bol), 50m2, 1-sobni800 €/mjesec",800 €/mjesec,Istrien,Wohnung,2026-11-30,Entfernt/Verkauft
 7583589,garsonijera najam Voćarska cesta500 €/mjesec,500 €/mjesec,Istrien,Wohnung,2026-10-02,Entfernt/Verkauft
-7693901,"iznajmljuje se 3s stan 80 m2 Zagreb Centar - Medveščak  - Kvaternikov trg- Tuškanova ul, kat 1 lift1.050 €/mjesec",1.050 €/mjesec,Istrien,Wohnung,2026-12-05,Aktiv
+7693901,"iznajmljuje se 3s stan 80 m2 Zagreb Centar - Medveščak  - Kvaternikov trg- Tuškanova ul, kat 1 lift1.050 €/mjesec",1.050 €/mjesec,Istrien,Wohnung,2026-12-05,Entfernt/Verkauft
 7658023,klijet/vinograd/voćnjak38.000 €2.111 €/m2,38.000 €,Istrien,Wohnung,2026-11-06,Entfernt/Verkauft
 7613349,najam stana460 €/mjesec,460 €/mjesec,Istrien,Wohnung,2026-10-08,Entfernt/Verkauft
 7553180,prodaja stana215.000 €7.167 €/m2,215.000 €,Istrien,Wohnung,2026-09-22,Entfernt/Verkauft
